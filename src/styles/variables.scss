@@ -1,0 +1,67 @@
+// ============================================================
+// Design Tokens — 全站唯一色彩来源，禁止在组件内写裸色值
+// ============================================================
+
+// --- 主色 Teal ---
+$primary-50:  #FCEBF0;
+$primary-100: #F7D5DF;
+$primary-200: #E7A2B4;
+$primary-500: #CA526C;
+$primary-600: #BE3455;
+$primary-700: #9F2A46;
+$primary-900: #5E1728;
+
+// --- 低饱和云端中性色 ---
+$bg:             #F4F5F7;
+$surface:        #FCFCFD;
+$border:         #DFE3E8;
+$border-strong:  #C7CFDA;
+$text-primary:   #252A31;
+$text-secondary: #68717D;
+$text-muted:     #8A94A3;
+
+// --- 语义色 ---
+$success:    #16A34A;
+$success-bg: #F0FDF4;
+$warning:    #D97706;
+$warning-bg: #FFFBEB;
+$danger:     #DC2626;
+$danger-bg:  #FEF2F2;
+$info:       #315A72;
+$info-bg:    #EEF4F7;
+
+// --- 圆角 ---
+$radius-sm:   4px;
+$radius-md:   8px;
+$radius-lg:   8px;
+$radius-full: 9999px;
+
+// --- 阴影 ---
+$shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.08), 0 1px 2px rgba(15, 23, 42, 0.04);
+$shadow-md: 0 4px 12px rgba(15, 23, 42, 0.10), 0 2px 4px rgba(15, 23, 42, 0.06);
+
+// --- 过渡 ---
+$transition-base: all 0.15s ease;
+
+// --- CSS 自定义属性（供 JS 读取）---
+:root {
+  --primary:        #{$primary-600};
+  --primary-hover:  #{$primary-700};
+  --primary-light:  #{$primary-50};
+  --primary-text:   #{$primary-900};
+  --bg:             #{$bg};
+  --surface:        #{$surface};
+  --border:         #{$border};
+  --text-primary:   #{$text-primary};
+  --text-secondary: #{$text-secondary};
+  --text-muted:     #{$text-muted};
+  --success:        #{$success};
+  --warning:        #{$warning};
+  --danger:         #{$danger};
+  --info:           #{$info};
+  --radius-sm:      #{$radius-sm};
+  --radius-md:      #{$radius-md};
+  --radius-lg:      #{$radius-lg};
+  --shadow-sm:      #{$shadow-sm};
+  --shadow-md:      #{$shadow-md};
+}

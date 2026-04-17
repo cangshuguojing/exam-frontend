@@ -1,0 +1,63 @@
+// 全局基础样式
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 15px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: "Inter", "PingFang SC", "Microsoft YaHei UI", "Noto Sans SC", sans-serif;
+  background-color: $bg;
+  color: $text-primary;
+  line-height: 1.6;
+}
+
+a {
+  color: $primary-600;
+  text-decoration: none;
+
+  &:hover { color: $primary-700; }
+}
+
+// 滚动条美化
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: $border-strong;
+  border-radius: $radius-full;
+}
+::-webkit-scrollbar-thumb:hover { background: $text-muted; }
+
+// 工具类
+.text-primary   { color: $text-primary; }
+.text-secondary { color: $text-secondary; }
+.text-muted     { color: $text-muted; }
+.text-accent    { color: $primary-600; }
+.text-success   { color: $success; }
+.text-warning   { color: $warning; }
+.text-danger    { color: $danger; }
+
+.font-medium { font-weight: 500; }
+.font-semibold { font-weight: 600; }
+.font-bold { font-weight: 700; }
+
+.surface-card {
+  background: $surface;
+  border: 1px solid $border;
+  border-radius: $radius-lg;
+  box-shadow: $shadow-sm;
+}
+
+.page-container {
+  padding: 24px 32px;
+  max-width: 1280px;
+}

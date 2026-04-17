@@ -1,0 +1,32 @@
+{
+  "name": "exam-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc && vite build",
+    "build:pages": "vue-tsc && vite build --mode github-pages",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.4.21",
+    "vue-router": "^4.3.0",
+    "pinia": "^2.1.7",
+    "axios": "^1.6.8",
+    "element-plus": "^2.7.2",
+    "@element-plus/icons-vue": "^2.3.1",
+    "lucide-vue-next": "^0.372.0",
+    "echarts": "^5.5.0",
+    "vue-echarts": "^6.7.3",
+    "sass": "^1.75.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.4",
+    "@vue/tsconfig": "^0.5.1",
+    "typescript": "^5.4.5",
+    "vite": "^5.2.10",
+    "vue-tsc": "^2.0.13",
+    "unplugin-auto-import": "^0.17.6",
+    "unplugin-vue-components": "^0.26.0"
+  }
+}

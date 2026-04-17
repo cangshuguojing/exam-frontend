@@ -1,0 +1,94 @@
+// Element Plus 主题覆盖 — 统一为低饱和云端科技风
+// 必须在 main.ts 中 import 此文件（替代默认 element-plus/dist/index.css）
+
+@forward 'element-plus/theme-chalk/src/common/var.scss' with (
+  $colors: (
+    'primary': (
+      'base': #BE3455,
+    ),
+    'success': (
+      'base': #16A34A,
+    ),
+    'warning': (
+      'base': #D97706,
+    ),
+    'danger': (
+      'base': #DC2626,
+    ),
+    'info': (
+      'base': #315A72,
+    ),
+  )
+);
+
+@use 'element-plus/theme-chalk/src/index.scss' as *;
+
+:root {
+  --el-bg-color: #FCFCFD;
+  --el-bg-color-page: #F4F5F7;
+  --el-bg-color-overlay: #FCFCFD;
+  --el-fill-color-blank: #FCFCFD;
+  --el-fill-color-light: #F4F5F7;
+  --el-border-color: #DFE3E8;
+  --el-border-color-light: #E8ECF1;
+  --el-text-color-primary: #252A31;
+  --el-text-color-regular: #68717D;
+  --el-text-color-secondary: #8A94A3;
+}
+
+// 补充覆盖
+.el-button--primary {
+  --el-button-bg-color: #BE3455;
+  --el-button-border-color: #BE3455;
+  --el-button-hover-bg-color: #9F2A46;
+  --el-button-hover-border-color: #9F2A46;
+  --el-button-active-bg-color: #9F2A46;
+}
+
+.el-input__wrapper {
+  border-radius: 8px;
+  background-color: #FCFCFD;
+  box-shadow: 0 0 0 1px #DFE3E8 inset;
+
+  &:hover {
+    box-shadow: 0 0 0 1px #E7A2B4 inset;
+  }
+
+  &.is-focus {
+    box-shadow: 0 0 0 1px #BE3455 inset, 0 0 0 3px rgba(190, 52, 85, 0.16);
+  }
+}
+
+.el-card {
+  border-radius: 8px;
+  background: #FCFCFD;
+  border: 1px solid #DFE3E8;
+  box-shadow: 0 1px 3px rgba(37, 42, 49, 0.08);
+}
+
+.el-table {
+  --el-table-bg-color: #FCFCFD;
+  --el-table-tr-bg-color: #FCFCFD;
+  --el-table-header-bg-color: #F4F5F7;
+  --el-table-row-hover-bg-color: #FCEBF0;
+  --el-table-border-color: #E8ECF1;
+
+  th.el-table__cell {
+    font-weight: 600;
+    color: #68717D;
+    font-size: 13px;
+  }
+}
+
+.el-dialog {
+  --el-dialog-bg-color: #FCFCFD;
+  border-radius: 8px;
+}
+
+.el-pagination.is-background .el-pager li.is-active {
+  background-color: #BE3455;
+}
+
+.el-tag {
+  border-radius: 9999px;
+}
